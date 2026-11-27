@@ -1,9 +1,87 @@
 1:"$Sreact.fragment"
-2:I[80758,["/_next/static/chunks/d7d414d793eabc84.js","/_next/static/chunks/324b4ac55460c45d.js","/_next/static/chunks/ebb5afb3daef905e.js","/_next/static/chunks/a74b6700403514fd.js","/_next/static/chunks/b94acd82f1b9a88e.js","/_next/static/chunks/3920cf551fa97cc0.js"],"Documents"]
-3:I[90186,["/_next/static/chunks/d7d414d793eabc84.js","/_next/static/chunks/324b4ac55460c45d.js","/_next/static/chunks/ebb5afb3daef905e.js","/_next/static/chunks/a74b6700403514fd.js","/_next/static/chunks/b94acd82f1b9a88e.js","/_next/static/chunks/3920cf551fa97cc0.js"],"MarkdownRenderer"]
-4:I[97367,["/_next/static/chunks/208d109d56c94dec.js","/_next/static/chunks/9a13402b4e5995b7.js"],"OutletBoundary"]
-5:"$Sreact.suspense"
-:HL["/_next/static/chunks/5435313279d89d04.css","style"]
-:HL["/_next/static/chunks/7f3ae6cd40b042aa.css","style"]
-0:{"buildId":"dfBWhEEs1XJ-OEpDjVYfv","rsc":["$","$1","c",{"children":[["$","$L2",null,{"navigation":[{"title":"使用指南","items":[{"label":"快速上手","href":"/guide/quick-start"},{"label":"安装指南","href":"/guide/installation"},{"label":"深色模式","href":"/guide/dark-mode"},{"label":"更新日志","href":"/guide/changelog"},{"label":"版本说明","href":"/guide/versions"}]},{"title":"解答疑惑","items":[{"label":"常见问题","href":"/guide/faq"},{"label":"反馈与建议","href":"/guide/feedback"}]}],"children":["$","$L3",null,{"content":"# 深色模式\n\n组件库内置深色模式主题，你可以轻易的切换到深色模式。\n\n### 如何切换为深色模式\n组件库通过 `body` 标签上的 `apron-theme` 属性来表明主题，你可以修改这个属性来切换：\n```javascript\n// 设置为深色模式\ndocument.body.setAttribute('apron-theme', 'dark');\n\n// 恢复\ndocument.body.removeAttribute('apron-theme');\n```\n\n跟随系统主题自当切换则使用 `prefers-color-scheme` 属性\n```javascript\nconst darkThemeMq = window.matchMedia(\"(prefers-color-scheme: dark)\");\n\ndarkThemeMq.addEventListener('change', e => {\n  if (e.matches) {\n    document.body.setAttribute('apron-theme', 'dark');\n  } else {\n    document.body.removeAttribute('apron-theme');\n  }\n});\n```\n\n### 原理\nApron Design 使用 CSS 变量来构建颜色体系，并且在深色模式下有一套完整的颜色组。"}]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/5435313279d89d04.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/7f3ae6cd40b042aa.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/ebb5afb3daef905e.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/a74b6700403514fd.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/b94acd82f1b9a88e.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/3920cf551fa97cc0.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"loading":null,"isPartial":false}
-6:null
+3:"/_next/static/chunks/0ix3t3mi4ypms.js"
+4:"/_next/static/chunks/0avn4y8jsqb_6.js"
+5:I[69729,["$3","$4"],"ClientProviders"]
+6:I[39756,["$3","$4"],"default"]
+7:I[37457,["$3","$4"],"default"]
+14:"ViewportBoundary"
+15:I[97367,["$3","$4"],"$14"]
+:HL["/_next/static/chunks/1rzubw_lb20xz.css","style"]
+:HL["/_next/static/chunks/12kgpkxszf8fp.css","style"]
+:HL["/_next/static/chunks/21pj5xltvo9wn.css","style"]
+2:T6a1,
+              (function() {
+                try {
+                  const savedMode = localStorage.getItem("themeMode");
+                  let themeMode = "system";
+                  
+                  if (savedMode) {
+                    themeMode = savedMode;
+                  } else {
+                    const oldTheme = localStorage.getItem("theme");
+                    if (oldTheme) {
+                      themeMode = oldTheme;
+                    } else {
+                      themeMode = "system";
+                    }
+                  }
+                  
+                  let themeValue = "light";
+                  if (themeMode === "system") {
+                    themeValue = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+                  } else {
+                    themeValue = themeMode;
+                  }
+                  
+                  document.documentElement.setAttribute("apron-theme", themeValue);
+                  const bgColor = themeValue === "dark" ? "#000000" : "#FFFFFF";
+                  document.documentElement.style.backgroundColor = bgColor;
+                  if (document.body) {
+                    document.body.style.backgroundColor = bgColor;
+                    document.body.setAttribute("apron-theme", themeValue);
+                  }
+                } catch (e) {
+                  document.documentElement.setAttribute("apron-theme", "light");
+                  document.documentElement.style.backgroundColor = "#FFFFFF";
+                  if (document.body) {
+                    document.body.setAttribute("apron-theme", "light");
+                  }
+                }
+              })();
+            9:X
+d:X
+d:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L12","p":"$@13","v":null,"s":"$9"}}]]
+e:[["children",{"s":{"n":"alias","t":"d","k":"dark-mode","s":[]},"h":96,"d":{"r":"$Lf","p":"$@10","v":"$d","s":"$9"},"c":"$Q11"}]]
+a:[["children",{"s":"guide","h":96,"d":{"r":"$Lb","p":"$@c","v":"$d","s":"$9"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1rzubw_lb20xz.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/12kgpkxszf8fp.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/21pj5xltvo9wn.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0ix3t3mi4ypms.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0avn4y8jsqb_6.js","async":true}]],["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","type":"image/x-icon","href":"/facicon.ico"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":"$L16"}],"$L17","$L18"]}],"p":"$@19","v":null,"s":"$9"}},"a":"$@1a","u":"$@1b","b":"j4HZ_aG1y6V5m_BxLUQqf"}
+1c:"/_next/static/chunks/2ed0ehx-htgr5.js"
+1d:"/_next/static/chunks/2ppas7qklw1d5.js"
+1e:"/_next/static/chunks/19bywlulyr46p.js"
+1f:"/_next/static/chunks/0__087e97935e.js"
+20:I[80758,["$3","$4","$1c","$1d","$1e","$1f"],"Documents"]
+21:"MarkdownRenderer"
+22:I[90186,["$3","$4","$1c","$1d","$1e","$1f"],"$21"]
+23:I[97367,["$3","$4"],"OutletBoundary"]
+24:"$Sreact.suspense"
+26:"MetadataBoundary"
+27:I[97367,["$3","$4"],"$26"]
+28:I[27201,["$3","$4"],"IconMark"]
+:HL["/_next/static/chunks/2dhqsbrah26ej.css","style"]
+:HL["/_next/static/chunks/3a_wqo1c1_fok.css","style"]
+b:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}]
+f:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}]
+12:["$","$1","c",{"children":[["$","$L20",null,{"navigation":[{"title":"使用指南","items":[{"label":"快速上手","href":"/guide/quick-start"},{"label":"安装指南","href":"/guide/installation"},{"label":"深色模式","href":"/guide/dark-mode"},{"label":"更新日志","href":"/guide/changelog"},{"label":"版本说明","href":"/guide/versions"}]},{"title":"解答疑惑","items":[{"label":"常见问题","href":"/guide/faq"},{"label":"反馈与建议","href":"/guide/feedback"}]}],"children":["$","$L22",null,{"content":"# 深色模式\n\n组件库内置深色模式主题，你可以轻易的切换到深色模式。\n\n### 如何切换为深色模式\n组件库通过 `body` 标签上的 `apron-theme` 属性来表明主题，你可以修改这个属性来切换：\n```javascript\n// 设置为深色模式\ndocument.body.setAttribute('apron-theme', 'dark');\n\n// 恢复\ndocument.body.removeAttribute('apron-theme');\n```\n\n跟随系统主题自当切换则使用 `prefers-color-scheme` 属性\n```javascript\nconst darkThemeMq = window.matchMedia(\"(prefers-color-scheme: dark)\");\n\ndarkThemeMq.addEventListener('change', e => {\n  if (e.matches) {\n    document.body.setAttribute('apron-theme', 'dark');\n  } else {\n    document.body.removeAttribute('apron-theme');\n  }\n});\n```\n\n### 原理\nApron Design 使用 CSS 变量来构建颜色体系，并且在深色模式下有一套完整的颜色组。"}]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2dhqsbrah26ej.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3a_wqo1c1_fok.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2ed0ehx-htgr5.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2ppas7qklw1d5.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/19bywlulyr46p.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/0__087e97935e.js","async":true}]],["$","$L23",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]]}]
+16:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+17:["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Apron Design · 秩序之下 · 想象之上"}],["$","meta","1",{"name":"description","content":"Apron Design 是一套完全开源的 C 端组件库方案，支持 React、Vue3 和微信小程序多端开发。提供丰富的 UI 组件、优雅的设计系统和完善的开发文档，助力开发者快速构建高质量的用户界面。秩序之下，想象之上，解构复杂，聚合光芒。"}],["$","meta","2",{"name":"keywords","content":"组件库,React组件库,Vue组件库,Vue3组件库,微信小程序,小程序,UI组件,开源组件库,前端组件,设计系统,Apron Design,C端组件,跨端开发,用户界面"}],["$","link","3",{"rel":"shortcut icon","href":"/logo.png"}],["$","link","4",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","link","5",{"rel":"icon","href":"/facicon.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","6",{"rel":"icon","href":"/facicon.ico","sizes":"16x16","type":"image/x-icon"}],["$","link","7",{"rel":"apple-touch-icon","href":"/logo.png"}],["$","$L28","8",{}]]}]}],null]}]
+18:["$","meta",null,{"name":"next-size-adjust","content":""}]
+9:300
+25:null
+1b:true
+9:C
+1a:0
+10:"$undefined"
+c:"$undefined"
+8:"$undefined"
+19:"$undefined"
+13:"$undefined"

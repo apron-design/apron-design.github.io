@@ -1,0 +1,149 @@
+1:"$Sreact.fragment"
+3:"/_next/static/chunks/0ix3t3mi4ypms.js"
+4:"/_next/static/chunks/0j6ilm-47h_6b.js"
+5:I[69729,["$3","$4"],"ClientProviders"]
+6:I[39756,["$3","$4"],"default"]
+7:I[37457,["$3","$4"],"default"]
+:HL["/_next/static/chunks/08012ll-o_a4f.css","style"]
+:HL["/_next/static/chunks/3v5d6exkf45-q.css","style"]
+:HL["/_next/static/chunks/1r59e4cg-i66c.css","style"]
+:HL["/_next/static/chunks/12kgpkxszf8fp.css","style"]
+:HL["/_next/static/chunks/21pj5xltvo9wn.css","style"]
+2:T6a1,
+              (function() {
+                try {
+                  const savedMode = localStorage.getItem("themeMode");
+                  let themeMode = "system";
+                  
+                  if (savedMode) {
+                    themeMode = savedMode;
+                  } else {
+                    const oldTheme = localStorage.getItem("theme");
+                    if (oldTheme) {
+                      themeMode = oldTheme;
+                    } else {
+                      themeMode = "system";
+                    }
+                  }
+                  
+                  let themeValue = "light";
+                  if (themeMode === "system") {
+                    themeValue = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+                  } else {
+                    themeValue = themeMode;
+                  }
+                  
+                  document.documentElement.setAttribute("apron-theme", themeValue);
+                  const bgColor = themeValue === "dark" ? "#000000" : "#FFFFFF";
+                  document.documentElement.style.backgroundColor = bgColor;
+                  if (document.body) {
+                    document.body.style.backgroundColor = bgColor;
+                    document.body.setAttribute("apron-theme", themeValue);
+                  }
+                } catch (e) {
+                  document.documentElement.setAttribute("apron-theme", "light");
+                  document.documentElement.style.backgroundColor = "#FFFFFF";
+                  if (document.body) {
+                    document.body.setAttribute("apron-theme", "light");
+                  }
+                }
+              })();
+            a:X
+e:X
+e:C
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L13","p":"$@14","v":null,"s":"$a"}}]]
+f:[["children",{"s":{"n":"alias","t":"d","k":"getting-started","s":[]},"h":96,"d":{"r":"$L10","p":"$@11","v":"$e","s":"$a"},"c":"$Q12"}]]
+b:[["children",{"s":"flutter","h":96,"d":{"r":"$Lc","p":"$@d","v":"$e","s":"$a"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/08012ll-o_a4f.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3v5d6exkf45-q.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/1r59e4cg-i66c.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/12kgpkxszf8fp.css","precedence":"next"}],["$","link","4",{"rel":"stylesheet","href":"/_next/static/chunks/21pj5xltvo9wn.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0ix3t3mi4ypms.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0j6ilm-47h_6b.js","async":true}]],["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","type":"image/x-icon","href":"/facicon.ico"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],"$L8"]}]}]],[]]}]}]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":"$L15","p":"$@16","v":null,"s":"$a"}},"a":"$@17","u":"$@18","b":"C-KBiqDmfwnzXhA3IBNdA"}
+19:"/_next/static/chunks/0dafjdnfe-kzn.js"
+1a:"/_next/static/chunks/31rt4a2_brc_9.js"
+1b:"/_next/static/chunks/1q9hcc04yemxp.js"
+1c:"/_next/static/chunks/2zd20q5sqi-t5.js"
+1d:"/_next/static/chunks/1_1avrnx_p_zb.js"
+1e:I[80758,["$3","$4","$19","$1a","$1b","$1c","$1d"],"Documents"]
+1f:"MarkdownRenderer"
+20:I[90186,["$3","$4","$19","$1a","$1b","$1c","$1d"],"$1f"]
+25:"ViewportBoundary"
+26:I[97367,["$3","$4"],"$25"]
+27:"MetadataBoundary"
+28:I[97367,["$3","$4"],"$27"]
+29:"$Sreact.suspense"
+2a:I[27201,["$3","$4"],"IconMark"]
+:HL["/_next/static/chunks/28mtx8gd8r__o.css","style"]
+:HL["/_next/static/chunks/0xqy4tqwg-0kh.css","style"]
+8:["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]
+c:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}]
+10:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}]
+21:T76f,# 开始使用
+
+Apron Design Flutter 是基于 Flutter 原生 Widget 的组件库，提供与 Apron Design 设计语言一致的主题和常用界面组件。组件包目前仍在持续完善中，具体可用范围以当前版本的导出和示例为准。
+
+## Android 真机体验
+
+可在 Android 真机上安装体验 Flutter 示例应用。你也可以用手机扫描下方二维码打开本页面，再点击下载按钮获取 APK。
+
+[下载 Android APK](https://github.com/apron-design/dart/releases/download/v27.0.0-preview/v27.0.0-preview.apk)
+
+扫描下方二维码可在手机上打开本页面，再点击下载 APK：
+
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=https%3A%2F%2Fapron.design%2Fflutter%2Fgetting-started" alt="扫描后打开 Flutter 开始使用页面的二维码" width="160" height="160" />
+
+## 环境要求
+
+- Flutter 3.27 或更高版本
+- Dart 3.6 或更高版本
+
+## 安装
+
+在 `pubspec.yaml` 中添加依赖：
+
+```yaml
+dependencies:
+  apron_design: ^27.0.0
+```
+
+然后运行 `flutter pub get`。
+
+## 配置主题
+
+在应用入口导入组件库，并将 Apron Design 的亮色和暗色主题扩展加入 `ThemeData`：
+
+```dart
+import 'package:apron_design/apron_design.dart';
+
+MaterialApp(
+  theme: ThemeData(extensions: const [ApronDesignTheme.light]),
+  darkTheme: ThemeData(extensions: const [ApronDesignTheme.dark]),
+  home: const MyHomePage(),
+);
+```
+
+也可以只设置正在使用的主题。未显式配置扩展时，组件会根据 Flutter 当前的亮/暗色模式选择默认 Apron 主题。
+
+## 使用组件
+
+```dart
+ApronButton(
+  variant: ApronButtonVariant.primary,
+  onPressed: () {},
+  child: const Text('创建'),
+)
+```
+
+布局组件可组合 Flutter 子组件，例如 `ApronGridRow` / `ApronGridCol` 和 `ApronSpace`。更多组件请从左侧目录进入；可运行示例位于 Flutter 包的 `example/` 目录。
+13:["$","$1","c",{"children":[["$","$L1e",null,{"navigation":[{"title":"","items":[{"label":"开始使用","href":"/flutter/getting-started"},{"label":"主题","href":"/flutter/theme"}]},{"title":"通用","items":[{"label":"按钮 Button","href":"/flutter/button"},{"label":"链接 Link","href":"/flutter/link"}]},{"title":"布局","items":[{"label":"分割线 Divider","href":"/flutter/divider"},{"label":"栅格 Grid","href":"/flutter/grid"},{"label":"间距 Space","href":"/flutter/space"}]},{"title":"数据展示","items":[{"label":"头像 Avatar","href":"/flutter/avatar"},{"label":"徽标 Badge","href":"/flutter/badge"},{"label":"卡片 Card","href":"/flutter/card"},{"label":"折叠面板 Collapse","href":"/flutter/collapse"},{"label":"空状态 Empty","href":"/flutter/empty"},{"label":"图片 Image","href":"/flutter/image"},{"label":"气泡 Popover","href":"/flutter/popover"},{"label":"标签页 Tabs","href":"/flutter/tabs"},{"label":"标签 Tag","href":"/flutter/tag"},{"label":"时间线 Timeline","href":"/flutter/timeline"},{"label":"工具提示 Tooltip","href":"/flutter/tooltip"},{"label":"评分 Rate","href":"/flutter/rate"},{"label":"条码 Barcode","href":"/flutter/barcode"}]},{"title":"表单","items":[{"label":"表单 Form","href":"/flutter/form"},{"label":"级联选择 Cascader","href":"/flutter/cascader"},{"label":"复选框 Checkbox","href":"/flutter/checkbox"},{"label":"日历 Calendar","href":"/flutter/calendar"},{"label":"日期选择 DatePicker","href":"/flutter/date-picker"},{"label":"输入框 Input","href":"/flutter/input"},{"label":"验证码 InputOtp","href":"/flutter/input-otp"},{"label":"单选 Radio","href":"/flutter/radio"},{"label":"选择器 Select","href":"/flutter/select"},{"label":"开关 Switch","href":"/flutter/switch"},{"label":"文本域 Textarea","href":"/flutter/textarea"}]},{"title":"反馈与导航","items":[{"label":"警告 Alert","href":"/flutter/alert"},{"label":"抽屉 Drawer","href":"/flutter/drawer"},{"label":"消息 Message","href":"/flutter/message"},{"label":"模态框 Modal","href":"/flutter/modal"},{"label":"气泡确认 Popconfirm","href":"/flutter/popconfirm"},{"label":"加载 Spin","href":"/flutter/spin"},{"label":"骨架屏 Skeleton","href":"/flutter/skeleton"},{"label":"步骤 Steps","href":"/flutter/steps"}]},{"title":"媒体","items":[{"label":"视频 Video","href":"/flutter/video"},{"label":"音频 Audio","href":"/flutter/audio"}]}],"children":["$","$L20",null,{"content":"$21"}]}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/28mtx8gd8r__o.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/0xqy4tqwg-0kh.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0dafjdnfe-kzn.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/31rt4a2_brc_9.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1q9hcc04yemxp.js","async":true}],"$L22","$L23"],"$L24"]}]
+15:["$","$1","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$29",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Apron Design · 秩序之下 · 想象之上"}],["$","meta","1",{"name":"description","content":"Apron Design 是一套完全开源的 C 端组件库方案，支持 React、Vue3 和微信小程序多端开发。提供丰富的 UI 组件、优雅的设计系统和完善的开发文档，助力开发者快速构建高质量的用户界面。秩序之下，想象之上，解构复杂，聚合光芒。"}],["$","meta","2",{"name":"keywords","content":"组件库,React组件库,Vue组件库,Vue3组件库,微信小程序,小程序,UI组件,开源组件库,前端组件,设计系统,Apron Design,C端组件,跨端开发,用户界面"}],["$","link","3",{"rel":"shortcut icon","href":"/logo.png"}],["$","link","4",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","link","5",{"rel":"icon","href":"/facicon.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","6",{"rel":"icon","href":"/facicon.ico","sizes":"16x16","type":"image/x-icon"}],["$","link","7",{"rel":"apple-touch-icon","href":"/logo.png"}],["$","$L2a","8",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+2b:I[97367,["$3","$4"],"OutletBoundary"]
+22:["$","script","script-3",{"src":"/_next/static/chunks/2zd20q5sqi-t5.js","async":true}]
+23:["$","script","script-4",{"src":"/_next/static/chunks/1_1avrnx_p_zb.js","async":true}]
+24:["$","$L2b",null,{"children":["$","$29",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
+18:true
+a:300
+2c:null
+a:C
+17:0
+11:"$undefined"
+d:"$undefined"
+16:"$undefined"
+9:"$undefined"
+14:"$undefined"

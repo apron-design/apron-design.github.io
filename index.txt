@@ -1,10 +1,13 @@
 1:"$Sreact.fragment"
-3:"/_next/static/chunks/0ix3t3mi4ypms.js"
-4:"/_next/static/chunks/0j6ilm-47h_6b.js"
-5:I[69729,["$3","$4"],"ClientProviders"]
-6:I[39756,["$3","$4"],"default"]
-7:I[37457,["$3","$4"],"default"]
-d:I[68027,["$3","$4"],"default",1]
+3:"/_next/static/chunks/1kskudn8qyg7g.js"
+4:"/_next/static/chunks/0fw2w7cjqi1eo.js"
+5:"/_next/static/chunks/2uevpqd657ebs.js"
+6:"/_next/static/chunks/1o3fal078dd_t.js"
+7:"/_next/static/chunks/0ztruat5s1r8t.js"
+8:I[69729,["$3","$4","$5","$6","$7"],"ClientProviders"]
+9:I[39756,["$3","$4","$5","$6","$7"],"default"]
+a:I[37457,["$3","$4","$5","$6","$7"],"default"]
+10:I[68027,["$3","$4","$5","$6","$7"],"default",1]
 :HL["/_next/static/chunks/08012ll-o_a4f.css","style"]
 :HL["/_next/static/chunks/3v5d6exkf45-q.css","style"]
 :HL["/_next/static/chunks/1r59e4cg-i66c.css","style"]
@@ -55,31 +58,31 @@ d:I[68027,["$3","$4"],"default",1]
                   }
                 }
               })();
-            a:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$Lb","p":false,"v":null}}]]
-0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/08012ll-o_a4f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3v5d6exkf45-q.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/1r59e4cg-i66c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/12kgpkxszf8fp.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","4",{"rel":"stylesheet","href":"/_next/static/chunks/21pj5xltvo9wn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0ix3t3mi4ypms.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0j6ilm-47h_6b.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","type":"image/x-icon","href":"/facicon.ico"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],"$L8","$L9"]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],"p":false,"v":null},"c":"$Qa"},"h":{"r":"$Lc","p":false,"v":null}},"m":"$undefined","G":["$d",["$Le","$Lf","$L10","$L11","$L12"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Nn6yMaZEdsoTqQpDk44QM"}
-13:I[47257,["$3","$4"],"ClientPageRoot"]
-14:"/_next/static/chunks/2_xern2ihjq6q.js"
-15:"/_next/static/chunks/00m0pzhb977bl.js"
-16:"/_next/static/chunks/1_1avrnx_p_zb.js"
-17:I[31713,["$3","$4","$14","$15","$16"],"default"]
-1a:I[97367,["$3","$4"],"OutletBoundary"]
-1b:"$Sreact.suspense"
-1d:"ViewportBoundary"
-1e:I[97367,["$3","$4"],"$1d"]
-20:"MetadataBoundary"
-21:I[97367,["$3","$4"],"$20"]
-8:["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}]
-9:["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]
-b:["$","$1","c",{"children":[["$","$L13",null,{"Component":"$17","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@18","$@19"]}}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1_jiw5nz7yqt9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/11q5469tft7o6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/2nzczy9tos03s.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/0tphd57nd_t7i.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2_xern2ihjq6q.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/00m0pzhb977bl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/1_1avrnx_p_zb.js","async":true,"nonce":"$undefined"}]],["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}]
-c:["$","$1","h",{"children":[null,["$","$L1e",null,{"children":"$L1f"}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":"$L22"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-e:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/08012ll-o_a4f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
-f:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3v5d6exkf45-q.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
-10:["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/1r59e4cg-i66c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
-11:["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/12kgpkxszf8fp.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
-12:["$","link","4",{"rel":"stylesheet","href":"/_next/static/chunks/21pj5xltvo9wn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
-18:{}
-19:"$b:props:children:0:props:serverProvidedParams:params"
-1f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-23:I[27201,["$3","$4"],"IconMark"]
-1c:null
-22:[["$","title","0",{"children":"Apron Design · 秩序之下 · 想象之上"}],["$","meta","1",{"name":"description","content":"Apron Design 是一套完全开源的 C 端组件库方案，支持 React、Vue3 和微信小程序多端开发。提供丰富的 UI 组件、优雅的设计系统和完善的开发文档，助力开发者快速构建高质量的用户界面。秩序之下，想象之上，解构复杂，聚合光芒。"}],["$","meta","2",{"name":"keywords","content":"组件库,React组件库,Vue组件库,Vue3组件库,微信小程序,小程序,UI组件,开源组件库,前端组件,设计系统,Apron Design,C端组件,跨端开发,用户界面"}],["$","link","3",{"rel":"shortcut icon","href":"/logo.png"}],["$","link","4",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","link","5",{"rel":"icon","href":"/facicon.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","6",{"rel":"icon","href":"/facicon.ico","sizes":"16x16","type":"image/x-icon"}],["$","link","7",{"rel":"apple-touch-icon","href":"/logo.png"}],["$","$L23","8",{}]]
+            d:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$Le","p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/08012ll-o_a4f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3v5d6exkf45-q.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/1r59e4cg-i66c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/12kgpkxszf8fp.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","4",{"rel":"stylesheet","href":"/_next/static/chunks/21pj5xltvo9wn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1kskudn8qyg7g.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0fw2w7cjqi1eo.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/2uevpqd657ebs.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/1o3fal078dd_t.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/0ztruat5s1r8t.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","type":"image/x-icon","href":"/facicon.ico"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],"$Lb","$Lc"]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":"$Lf","p":false,"v":null}},"m":"$undefined","G":["$10",["$L11","$L12","$L13","$L14","$L15"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"0intKyv1uvhqmq24S98U5"}
+16:I[47257,["$3","$4","$5","$6","$7"],"ClientPageRoot"]
+17:"/_next/static/chunks/3xm3--ev_frvp.js"
+18:"/_next/static/chunks/3_9-r_2tn_jmc.js"
+19:"/_next/static/chunks/1zj3xog9c3uls.js"
+1a:I[31713,["$3","$4","$5","$6","$7","$17","$18","$19"],"default"]
+1d:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+20:"ViewportBoundary"
+21:I[97367,["$3","$4","$5","$6","$7"],"$20"]
+23:"MetadataBoundary"
+24:I[97367,["$3","$4","$5","$6","$7"],"$23"]
+b:["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}]
+c:["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]
+e:["$","$1","c",{"children":[["$","$L16",null,{"Component":"$1a","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@1b","$@1c"]}}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1_jiw5nz7yqt9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/11q5469tft7o6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/2nzczy9tos03s.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/0tphd57nd_t7i.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3xm3--ev_frvp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/3_9-r_2tn_jmc.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/1zj3xog9c3uls.js","async":true,"nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
+f:["$","$1","h",{"children":[null,["$","$L21",null,{"children":"$L22"}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":"$L25"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+11:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/08012ll-o_a4f.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+12:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3v5d6exkf45-q.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+13:["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/1r59e4cg-i66c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+14:["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/12kgpkxszf8fp.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+15:["$","link","4",{"rel":"stylesheet","href":"/_next/static/chunks/21pj5xltvo9wn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+1b:{}
+1c:"$e:props:children:0:props:serverProvidedParams:params"
+22:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+26:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
+1f:null
+25:[["$","title","0",{"children":"Apron Design · 秩序之下 · 想象之上"}],["$","meta","1",{"name":"description","content":"Apron Design 是一套完全开源的 C 端组件库方案，支持 React、Vue3 和微信小程序多端开发。提供丰富的 UI 组件、优雅的设计系统和完善的开发文档，助力开发者快速构建高质量的用户界面。秩序之下，想象之上，解构复杂，聚合光芒。"}],["$","meta","2",{"name":"keywords","content":"组件库,React组件库,Vue组件库,Vue3组件库,微信小程序,小程序,UI组件,开源组件库,前端组件,设计系统,Apron Design,C端组件,跨端开发,用户界面"}],["$","link","3",{"rel":"shortcut icon","href":"/logo.png"}],["$","link","4",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","link","5",{"rel":"icon","href":"/facicon.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","6",{"rel":"icon","href":"/facicon.ico","sizes":"16x16","type":"image/x-icon"}],["$","link","7",{"rel":"apple-touch-icon","href":"/logo.png"}],["$","$L26","8",{}]]

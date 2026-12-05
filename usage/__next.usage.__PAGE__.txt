@@ -1,9 +1,12 @@
 1:"$Sreact.fragment"
-3:"/_next/static/chunks/0ix3t3mi4ypms.js"
-4:"/_next/static/chunks/0j6ilm-47h_6b.js"
-5:I[69729,["$3","$4"],"ClientProviders"]
-6:I[39756,["$3","$4"],"default"]
-7:I[37457,["$3","$4"],"default"]
+3:"/_next/static/chunks/1kskudn8qyg7g.js"
+4:"/_next/static/chunks/0fw2w7cjqi1eo.js"
+5:"/_next/static/chunks/2uevpqd657ebs.js"
+6:"/_next/static/chunks/1o3fal078dd_t.js"
+7:"/_next/static/chunks/0ztruat5s1r8t.js"
+8:I[69729,["$3","$4","$5","$6","$7"],"ClientProviders"]
+9:I[39756,["$3","$4","$5","$6","$7"],"default"]
+a:I[37457,["$3","$4","$5","$6","$7"],"default"]
 :HL["/_next/static/chunks/08012ll-o_a4f.css","style"]
 :HL["/_next/static/chunks/3v5d6exkf45-q.css","style"]
 :HL["/_next/static/chunks/1r59e4cg-i66c.css","style"]
@@ -48,30 +51,30 @@
                   }
                 }
               })();
-            a:X
-e:X
+            e:X
+12:X
+12:C
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L14","p":"$@15","v":null,"s":"$e"}}]]
+f:[["children",{"s":"usage","h":96,"d":{"r":"$L10","p":"$@11","v":"$12","s":"$e"},"c":"$Q13"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/08012ll-o_a4f.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3v5d6exkf45-q.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/1r59e4cg-i66c.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/12kgpkxszf8fp.css","precedence":"next"}],["$","link","4",{"rel":"stylesheet","href":"/_next/static/chunks/21pj5xltvo9wn.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/1kskudn8qyg7g.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0fw2w7cjqi1eo.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2uevpqd657ebs.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/1o3fal078dd_t.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/0ztruat5s1r8t.js","async":true}]],["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","type":"image/x-icon","href":"/facicon.ico"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],"$Lb","$Lc"]}]}]],[]]}]}]}]]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":"$L16","p":"$@17","v":null,"s":"$e"}},"u":"$@18","b":"0intKyv1uvhqmq24S98U5"}
+1a:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
+1b:"$Sreact.suspense"
+1d:"ViewportBoundary"
+1e:I[97367,["$3","$4","$5","$6","$7"],"$1d"]
+1f:"MetadataBoundary"
+20:I[97367,["$3","$4","$5","$6","$7"],"$1f"]
+21:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
+b:["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}]
+c:["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]
+10:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}]
+14:["$","$1","c",{"children":["$L19",null,["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}]
+16:["$","$1","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Apron Design · 秩序之下 · 想象之上"}],["$","meta","1",{"name":"description","content":"Apron Design 是一套完全开源的 C 端组件库方案，支持 React、Vue3 和微信小程序多端开发。提供丰富的 UI 组件、优雅的设计系统和完善的开发文档，助力开发者快速构建高质量的用户界面。秩序之下，想象之上，解构复杂，聚合光芒。"}],["$","meta","2",{"name":"keywords","content":"组件库,React组件库,Vue组件库,Vue3组件库,微信小程序,小程序,UI组件,开源组件库,前端组件,设计系统,Apron Design,C端组件,跨端开发,用户界面"}],["$","link","3",{"rel":"shortcut icon","href":"/logo.png"}],["$","link","4",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","link","5",{"rel":"icon","href":"/facicon.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","6",{"rel":"icon","href":"/facicon.ico","sizes":"16x16","type":"image/x-icon"}],["$","link","7",{"rel":"apple-touch-icon","href":"/logo.png"}],["$","$L21","8",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+19:E{"digest":"NEXT_REDIRECT;replace;/usage/best-practices;307;"}
+1c:null
+18:true
+e:300
 e:C
-f:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L10","p":"$@11","v":null,"s":"$a"}}]]
-b:[["children",{"s":"usage","h":96,"d":{"r":"$Lc","p":"$@d","v":"$e","s":"$a"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/08012ll-o_a4f.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3v5d6exkf45-q.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/chunks/1r59e4cg-i66c.css","precedence":"next"}],["$","link","3",{"rel":"stylesheet","href":"/_next/static/chunks/12kgpkxszf8fp.css","precedence":"next"}],["$","link","4",{"rel":"stylesheet","href":"/_next/static/chunks/21pj5xltvo9wn.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0ix3t3mi4ypms.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0j6ilm-47h_6b.js","async":true}]],["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"icon","type":"image/x-icon","href":"/facicon.ico"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]]}],["$","body",null,{"className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","$L5",null,{"children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],"$L8"]}]}]],[]]}]}]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":"$L12","p":"$@13","v":null,"s":"$a"}},"a":"$@14","u":"$@15","b":"Nn6yMaZEdsoTqQpDk44QM"}
-17:I[97367,["$3","$4"],"OutletBoundary"]
-18:"$Sreact.suspense"
-1a:"ViewportBoundary"
-1b:I[97367,["$3","$4"],"$1a"]
-1c:"MetadataBoundary"
-1d:I[97367,["$3","$4"],"$1c"]
-1e:I[27201,["$3","$4"],"IconMark"]
-8:["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]
-c:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}]
-10:["$","$1","c",{"children":["$L16",null,["$","$L17",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@19"}]}]]}]
-12:["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Apron Design · 秩序之下 · 想象之上"}],["$","meta","1",{"name":"description","content":"Apron Design 是一套完全开源的 C 端组件库方案，支持 React、Vue3 和微信小程序多端开发。提供丰富的 UI 组件、优雅的设计系统和完善的开发文档，助力开发者快速构建高质量的用户界面。秩序之下，想象之上，解构复杂，聚合光芒。"}],["$","meta","2",{"name":"keywords","content":"组件库,React组件库,Vue组件库,Vue3组件库,微信小程序,小程序,UI组件,开源组件库,前端组件,设计系统,Apron Design,C端组件,跨端开发,用户界面"}],["$","link","3",{"rel":"shortcut icon","href":"/logo.png"}],["$","link","4",{"rel":"icon","href":"/favicon.ico?favicon.2vob68tjqpejf.ico","sizes":"256x256","type":"image/x-icon"}],["$","link","5",{"rel":"icon","href":"/facicon.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","6",{"rel":"icon","href":"/facicon.ico","sizes":"16x16","type":"image/x-icon"}],["$","link","7",{"rel":"apple-touch-icon","href":"/logo.png"}],["$","$L1e","8",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-16:E{"digest":"NEXT_REDIRECT;replace;/usage/best-practices;307;"}
-19:null
-15:true
-a:300
-a:C
-14:0
-d:"$undefined"
-13:"$undefined"
 11:"$undefined"
-9:"$undefined"
+17:"$undefined"
+15:"$undefined"
+d:"$undefined"

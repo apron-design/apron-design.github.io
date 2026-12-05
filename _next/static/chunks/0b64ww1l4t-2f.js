@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,42307,a=>{"use strict";var b=a.i(18566);a.s(["default",0,function(){(0,b.redirect)("/miniprogram/getting-started")}])}]);
